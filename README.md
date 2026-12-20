@@ -6,11 +6,14 @@ System analityczny (**Python 3.12 + SQLite + scikit-learn + Streamlit**) wspiera
 
 ## Podgląd aplikacji i wyników
 
-> `[TUTAJ WKLEJ ZRZUT EKRANU #1: docs/dashboard_kpi.png — główny ekran aplikacji Streamlit z kartami KPI i filtrem ryzyka opisu]`
+![Karty KPI kalibracji out-of-time](docs/dashboard_kpi.png)
+*Rys. 1. Karty KPI kalibracji (4 599 ofert porównawczych, 4 488 w indeksie, 376 zweryfikowanych okazji).*
 
-> `[TUTAJ WKLEJ ZRZUT EKRANU #2: docs/kalibracja_indeks.png — wykres indeksu zmiany cen (Otomoto vs. archiwum Kaggle) dla marek / makro]`
+![Indeks zmiany cen wg marek](docs/kalibracja_indeks.png)
+*Rys. 2. Indeks zmiany cen wg marek (poziom 3) dla bazy SQL wraz z wykresem.*
 
-> `[TUTAJ WKLEJ ZRZUT EKRANU #3: docs/top_okazje.png — tabela najlepszych okazji po kalibracji z widocznym statusem pewności (WYSOKI) i brakiem flag ryzyka]`
+![Najlepsze okazje po kalibracji](docs/top_okazje.png)
+*Rys. 3. Najlepsze okazje po kalibracji (aktywny filtr ryzyka, flaga_ryzyko_opisu = 0, pewność NISKI/SREDNI).*
 
 ## 1. Executive Summary
 
