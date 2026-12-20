@@ -1,0 +1,13 @@
+﻿__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+venv/
+dane/
+*.csv
+*.db
+*.db-shm
+*.db-wal
+*.zip
+raporty/
+modele/
